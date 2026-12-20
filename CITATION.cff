@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below. Replace with the arXiv entry once it is published."
+title: "Trillions on a Desktop: Running a 2.8T-Parameter Mixture-of-Experts Model on a Single Consumer GPU"
+authors:
+  - name: "SKAN"
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/<your-user>/trillions-on-a-desktop"
+keywords:
+  - mixture-of-experts
+  - LLM inference
+  - offloading
+  - MXFP4
+  - FP8
+  - Windows

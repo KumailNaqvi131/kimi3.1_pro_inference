@@ -1,0 +1,23 @@
+# kimi-run env (Windows): runs everything in src/ and the GPU benchmarks on the RTX 5090.
+# Create:   conda create -n kimi-run python=3.12 -y
+#           conda activate kimi-run
+#           pip install -r requirements-kimi-run.txt
+#
+# torch must be a CUDA 12.8+ build: the RTX 5090 (Blackwell, sm_120) has no kernels in older builds.
+# The extra index below is where PyTorch publishes those builds.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+
+# Tokenizer: AutoTokenizer loads the model's own tokenization_kimi.py (trust_remote_code),
+# which needs tiktoken.
+transformers
+tiktoken
+
+# Not imported by our scripts directly; torch uses it for tensor <-> array conversion.
+numpy
+
+# Everything else the scripts import (argparse, json, struct, re, time, ...) is Python's standard library.
+#
+# This file lists what the scripts need. For the EXACT versions installed in your working env,
+# also save a lock file from it:
+#   pip freeze > requirements-kimi-run.lock.txt

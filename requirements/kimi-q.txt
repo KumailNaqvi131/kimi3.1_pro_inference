@@ -1,0 +1,8 @@
+# kimi-q env: CPU-only FP8 conversion (tools/quantize_fp8.py) and its check (tools/verify_fp8.py).
+# Create:   conda create -n kimi-q python=3.12 -y
+#           conda activate kimi-q
+#           pip install -r requirements\kimi-q.txt
+#
+# The inspect_*, make_tier_plan, verify_copy and disk/cache benchmark scripts use only the
+# standard library and run in any of the three envs.
+numpy

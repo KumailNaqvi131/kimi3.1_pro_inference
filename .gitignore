@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Run outputs (logs/ holds run_log.json, routing_log.jsonl, CSVs from the studies)
+logs/
+*.lock.txt
+
+# Never commit model weights
+*.safetensors
+*.bin
+*.pt
+models/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

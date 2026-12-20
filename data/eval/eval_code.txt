@@ -1,0 +1,11 @@
+def merge_booking_windows(bookings, gap_minutes=15):
+    """Join bookings that start within gap_minutes of the previous one ending."""
+    bookings = sorted(bookings, key=lambda b: b["start"])
+    merged = []
+    for b in bookings:
+        if merged and b["start"] - merged[-1]["end"] <= gap_minutes:
+            merged[-1]["end"] = max(merged[-1]["end"], b["end"])
+            merged[-1]["guests"] += b["guests"]
+        else:
+            merged.append(dict(b))
+    return merged

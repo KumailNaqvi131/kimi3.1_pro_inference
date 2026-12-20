@@ -1,0 +1,8 @@
+# kimi-dl env: downloads (hf CLI) and the SHA-256 check in tools/verify_hashes.py.
+# Create:   conda create -n kimi-dl python=3.12 -y
+#           conda activate kimi-dl
+#           pip install -r requirements\kimi-dl.txt
+#
+# huggingface_hub provides both the `hf` command and the HfApi used by verify_hashes.py.
+
+huggingface_hub
